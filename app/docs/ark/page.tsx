@@ -61,11 +61,11 @@ export default function Page() {
     >
       <Text>这里只有手游的联机教程，如果是端游请找服主</Text>
       <Text my={1}>
-        手游需要使用
+        本教程的手游是根据
         <ExtLink href="https://space.bilibili.com/597869160">
           琳星Lin-C
         </ExtLink>{" "}
-        制作的版本
+        的版本制作，其他版本的手游方舟请自行测试！
       </Text>
 
       <DocDivider />
@@ -124,8 +124,9 @@ export default function Page() {
         <DocTip>
           如果加入游戏后闪退，检查双方游戏版本是否一致，如果是一致，主机重开游戏试试，还不行就找游戏开发者反馈bug，现阶段游戏还很多毛病
         </DocTip>
+        <DocTip>找游戏开发者或对应游戏交流群寻求帮助，喵服服主不玩这游戏，手游方舟bug太多，没法协助排查</DocTip>
         <DocTip>
-          客机使用下方的查房工具，填写主机的喵服IP，如果查找房间失败，则代表主机问题，反之客机问题
+          客机使用下方的查房工具（仅限于琳星版方舟，其他版本不清楚是否能用），填写主机的喵服IP，如果查找房间失败，则代表主机问题，反之客机问题
         </DocTip>
       </DocTips>
 
