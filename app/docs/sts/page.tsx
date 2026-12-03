@@ -20,7 +20,9 @@ export default function Page() {
       ]}
     >
       <Text>喵服杀戮尖塔交流Q群 698892019</Text>
-      <DocMuted mt={1}>联机有问题或找搭子请加群。群文件里有安卓启动器和游戏文件</DocMuted>
+      <DocMuted mt={1}>
+        联机有问题或找搭子请加群。群文件里有安卓启动器和游戏文件
+      </DocMuted>
 
       <DocDivider />
 
@@ -31,7 +33,8 @@ export default function Page() {
       <HighLight fontSize="sm">
         1. 不管端游还是手游，如果装了联机大厅或其他局域网联机mod要禁用
         <br />
-        2. 只需要端游安装这个局域网联机mod，手游使用启动器内置的局域网联机补丁就行
+        2.
+        只需要端游安装这个局域网联机mod，手游使用启动器内置的局域网联机补丁就行
       </HighLight>
 
       {/* <Text my={1} fontSize="sm">
@@ -51,19 +54,27 @@ export default function Page() {
         alt="off_lan_mod"
       /> */}
 
+      <VStack align="left" mt={1} spacing={1}>
+        <ExtLink
+          fontSize="sm"
+          href="/download/sts2局域网联机mod-适配v0.111.1.zip"
+        >
+          点击下载局域网联机mod-适配v0.111.1
+        </ExtLink>
+
+        <ExtLink
+          fontSize="sm"
+          href="/download/sts2局域网联机mod-适配v0.114.0.zip"
+        >
+          点击下载局域网联机mod-适配v0.114.0
+        </ExtLink>
+      </VStack>
+
       <Text mt={1} fontSize="sm">
-        局域网联机mod兼容最新beta版本v0.114.0，如需其他版本或有bug请加Q群找群主
-        698892019
+        如需其他版本或有bug请加Q群找群主 698892019
         <br />
         下载后解压，把文件夹放到游戏的mods目录里，就跟加其他mod一样
       </Text>
-
-      <ExtLink
-        fontSize="sm"
-        href="/download/sts2局域网联机mod-适配v0.114.0-版本v0.2.0.zip"
-      >
-        点击下载局域网联机mod
-      </ExtLink>
 
       <DocDivider />
 
