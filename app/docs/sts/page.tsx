@@ -34,7 +34,7 @@ export default function Page() {
         1. 不管端游还是手游，如果装了联机大厅或其他局域网联机mod要禁用
         <br />
         2.
-        只需要端游安装这个局域网联机mod，手游使用启动器内置的局域网联机补丁就行
+        只需要端游安装这个局域网联机mod，手游使用内置的局域网联机补丁就行
       </HighLight>
 
       {/* <Text my={1} fontSize="sm">
@@ -57,16 +57,16 @@ export default function Page() {
       <VStack align="left" mt={1} spacing={1}>
         <ExtLink
           fontSize="sm"
-          href="/download/sts2局域网联机mod-适配v0.111.1.zip"
+          href="/download/sts2局域网联机mod-适配v0.111.1-v0.2.2.zip"
         >
-          点击下载局域网联机mod-适配v0.111.1
+          点击下载局域网联机mod-适配v0.111.1（2026.12.05更新）
         </ExtLink>
 
         <ExtLink
           fontSize="sm"
-          href="/download/sts2局域网联机mod-适配v0.114.0.zip"
+          href="/download/sts2局域网联机mod-适配v0.114.0-v0.2.2.zip"
         >
-          点击下载局域网联机mod-适配v0.114.0
+          点击下载局域网联机mod-适配v0.114.0（2026.12.05更新）
         </ExtLink>
       </VStack>
 
