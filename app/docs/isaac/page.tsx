@@ -52,7 +52,7 @@ export default function Page() {
 
       <Heading size="md">试试安装局域网联机mod？</Heading>
       <DocMuted mt={1}>
-        这个mod刚开发出来没多久，bug较多。可以到以撒群里反馈bug，开发者也在群里。但用这个mod联机能稳定很多
+        这个mod刚开发出来没多久，会有些bug，可以到以撒群里反馈，开发者也在群里，用这个mod联机相对来说能更稳定
       </DocMuted>
       <VStack align="stretch" spacing={3}>
         <DocStep step={1} role="安装“以撒：忏悔+”">
@@ -82,8 +82,8 @@ export default function Page() {
             <br />
             如果打不开github也可以在这里下载，但不一定是最新版
             <br />
-            当前版本v0.14.0（2026.12.5更新）
-            <ExtLink href="/download/Isaac-LAN-v0.14.0-windows-x86.zip">
+            当前版本v0.14.1（2026.12.7更新）
+            <ExtLink href="/download/Isaac-LAN-v0.14.1-windows-x86.zip">
               点击下载联机mod
             </ExtLink>
           </Text>
