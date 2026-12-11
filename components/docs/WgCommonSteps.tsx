@@ -132,9 +132,9 @@ export const WgCommonSteps = ({ children }: { children: React.ReactNode }) => {
 
       {/* ⑥ 网页关闭不影响联机 */}
       <Text>
-        ⑥ 联机需要网页和WG客户端配合
+        ⑥ 联机需要网站和WG客户端配合
         <br />
-        网页负责：创建/加入房间
+        喵服网站（就是你现在开着的）负责：创建/加入房间
         <br />
         WG客户端负责：联机通信
         <br />

@@ -98,6 +98,16 @@ const Page = () => {
               {AdminQQ}
             </Text>
           </Flex>
+
+          <Text
+            mt={2}
+            fontSize="sm"
+            color="warning.text"
+            fontWeight="600"
+            lineHeight="1.8"
+          >
+            没有强制赞助啊！有很多免费节点可以使用！
+          </Text>
         </Card>
 
         {/* 赞助规则 */}
@@ -125,8 +135,8 @@ const Page = () => {
             <SectionHeading title="赞助专用节点解锁规则" mb={2} />
 
             <VStack align="stretch" spacing={2}>
-              <Text fontSize="sm"color="warning.text"fontWeight="600">
-               只需要房主赞助解锁，房间人数初始值为2
+              <Text fontSize="sm" color="warning.text" fontWeight="600">
+                只需要房主赞助解锁，房间人数初始值为2
               </Text>
 
               <Text fontSize="sm" color="text.main" lineHeight="1.8">
@@ -148,7 +158,8 @@ const Page = () => {
                 lineHeight="1.8"
               >
                 举例：多线节点赞助 10 元是 2 人房，20 元是 3 人房，之后每多 10
-                元加 1 人；跨境节点所需金额翻倍，即 20 元 2 人、40 元 3 人，依此类推
+                元加 1 人；跨境节点所需金额翻倍，即 20 元 2 人、40 元 3
+                人，依此类推
               </Text>
 
               <Text fontSize="sm" color="text.main" lineHeight="1.8">
