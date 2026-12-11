@@ -8,6 +8,6 @@ set -e
 git pull --rebase
 
 echo "Installing dependencies and building the project..."
-pnpm install
-pnpm build
+/root/.local/share/pnpm/bin/pnpm install
+/root/.local/share/pnpm/bin/pnpm build
 # pnpm start
