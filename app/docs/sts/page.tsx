@@ -64,9 +64,9 @@ export default function Page() {
 
         <ExtLink
           fontSize="sm"
-          href="/download/sts2局域网联机mod-适配v0.114.0-v0.2.2.zip"
+          href="/download/sts2局域网联机mod-适配v0.115.0-v0.2.3.zip"
         >
-          点击下载局域网联机mod-适配v0.114.0（2026.12.05更新）
+          点击下载局域网联机mod-适配v0.115.0（2026.12.11更新）
         </ExtLink>
       </VStack>
 
