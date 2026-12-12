@@ -9,6 +9,7 @@ import {
   DocTip,
   DocTips,
   ExtLink,
+  DocImage,
 } from "@/components/docs/DocParts";
 
 export default function Page() {
@@ -33,8 +34,7 @@ export default function Page() {
       <HighLight fontSize="sm">
         1. 不管端游还是手游，如果装了联机大厅或其他局域网联机mod要禁用
         <br />
-        2.
-        只需要端游安装这个局域网联机mod，手游使用内置的局域网联机补丁就行
+        2. 只需要端游安装这个局域网联机mod，手游使用内置的局域网联机补丁就行
       </HighLight>
 
       {/* <Text my={1} fontSize="sm">
@@ -48,11 +48,7 @@ export default function Page() {
       {/* <Text my={1} fontSize="sm">
         手游如果安装了IP联机mod，需要在启动器的设置里把“本地联机补丁”关掉
       </Text>
-      <DocImage
-        w="300px"
-        src="/images/sts/off_lan_mod.webp"
-        alt="off_lan_mod"
-      /> */}
+       */}
 
       <VStack align="left" mt={1} spacing={1}>
         <ExtLink
@@ -73,8 +69,14 @@ export default function Page() {
       <Text mt={1} fontSize="sm">
         如需其他版本或有bug请加Q群找群主 698892019
         <br />
-        下载后解压，把文件夹放到游戏的mods目录里，就跟加其他mod一样
+        下载后解压，把文件夹放到游戏的mods目录里
       </Text>
+
+      <DocImage
+        w="500px"
+        src="/images/sts/mod_install.webp"
+        alt="mod_install"
+      />
 
       <DocDivider />
 
