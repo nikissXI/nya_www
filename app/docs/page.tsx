@@ -518,8 +518,9 @@ const DocumentPage = () => {
                   <HighLight fontSize="sm" lineHeight="1.8">
                     鸿蒙6以下（不含6）直接用安卓的喵服客户端就行
                     <br />
-                    鸿蒙系统目前还有很多不稳定因素，有异常联系服主
+                    目前已知鸿蒙无法当主机，只能当客机（就是加入他人房间）
                     <br />
+                    还有其他异常联系服主
                   </HighLight>
                   ② 安装WG客户端
                   <Link
