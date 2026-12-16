@@ -32,23 +32,10 @@ export default function Page() {
       </Heading>
 
       <HighLight fontSize="sm">
-        1. 不管端游还是手游，如果装了联机大厅或其他局域网联机mod要禁用
+        1. 只需端游安装这个mod，因为端游不装mod不能用ip进行联机。手游使用内置的局域网联机补丁就行，默认启用的
         <br />
-        2. 只需要端游安装这个局域网联机mod，手游使用内置的局域网联机补丁就行
+        2. 不管端游还是手游，如果装了联机大厅或其他局域网联机mod要禁用，会冲突
       </HighLight>
-
-      {/* <Text my={1} fontSize="sm">
-        这里提供几个不同版本的IP联机mod，如果都不好使可以进群问问，或自己去创意工坊找其他同类mod
-      </Text>
-      <Flex gap={3} fontSize="sm">
-        <ExtLink href="/download/sts联机mod_v0.113.zip">适配v0.113</ExtLink>
-        <ExtLink href="/download/sts联机mod_v0.108.zip">适配v0.108</ExtLink>
-        <ExtLink href="/download/sts联机mod_v0.105.zip">适配v0.105</ExtLink>
-      </Flex> */}
-      {/* <Text my={1} fontSize="sm">
-        手游如果安装了IP联机mod，需要在启动器的设置里把“本地联机补丁”关掉
-      </Text>
-       */}
 
       <VStack align="left" mt={1} spacing={1}>
         <ExtLink
@@ -109,6 +96,7 @@ export default function Page() {
 
       <DocTips>
         <DocTip>如果装了联机大厅或其他局域网联机mod要禁用</DocTip>
+        <DocTip>主机、客机的mod列表要保持一致</DocTip>
         <DocTip>如果是Windows做主机，试试关闭系统防火墙</DocTip>
         <DocTip>如果加入后或规律性闪退、黑屏，请自行检查mod或是游戏bug</DocTip>
       </DocTips>
