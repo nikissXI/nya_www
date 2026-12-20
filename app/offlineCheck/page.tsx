@@ -55,6 +55,9 @@ export default function Page() {
             <>
               <Tip>
                 小米/红米设备，必须关掉“WLAN网络优化”
+                <Text as="span" color="warning.text" fontWeight="bold">
+                  （如果还是联机失败干脆把整个游戏加速关了）
+                </Text>
                 <Text
                   ml={2}
                   as="button"
