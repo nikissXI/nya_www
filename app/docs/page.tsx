@@ -243,7 +243,7 @@ const DocumentPage = () => {
               </Collapse>
 
               <Flex alignItems="center" mt={1} fontSize="sm">
-                <HighLight>注意！小米/红米设备要改个设置</HighLight>
+                <HighLight>注意！小米/红米设备要关掉游戏加速</HighLight>
                 <Text
                   ml={2}
                   as="span"
@@ -256,11 +256,6 @@ const DocumentPage = () => {
                 </Text>
               </Flex>
               <Collapse in={showXM}>
-                <Text fontSize="sm">
-                  游戏加速的“网络优化”会导致无法联机，系统版本不同可能不一样，脑子灵活点
-                  <br />
-                  关闭方法：找到系统的游戏加速，打开加速设置-&gt;性能增强-&gt;性能增强-&gt;把“WLAN网络优化”关闭
-                </Text>
                 <Image
                   src="/images/wg/xiaomi.webp"
                   alt="xiaomi"

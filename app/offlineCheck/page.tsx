@@ -54,9 +54,8 @@ export default function Page() {
           {platform === "android" && (
             <>
               <Tip>
-                小米/红米设备，必须关掉“WLAN网络优化”
                 <Text as="span" color="warning.text" fontWeight="bold">
-                  （如果还是联机失败干脆把整个游戏加速关了）
+                  小米/红米设备要关掉游戏加速
                 </Text>
                 <Text
                   ml={2}
@@ -78,11 +77,6 @@ export default function Page() {
                     p={3}
                     bg="bg.subtle"
                   >
-                    <Text fontSize="sm" color="text.muted" lineHeight="1.8">
-                      系统版本不同界面可能不一样（找不到可以干脆关掉游戏加速）
-                      <br />
-                      找到系统的游戏加速，打开加速设置-&gt;性能增强-&gt;性能增强-&gt;把“WLAN网络优化”关闭
-                    </Text>
                     <Image
                       w="100%"
                       maxW="600px"
