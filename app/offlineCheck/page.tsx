@@ -69,23 +69,14 @@ export default function Page() {
                   {showXM ? "点击收起" : "点击查看关闭方法"}
                 </Text>
                 <Collapse in={showXM}>
-                  <Box
+                  <Image
+                    w="100%"
+                    maxW="600px"
                     mt={2}
-                    border="1px solid"
-                    borderColor="border.line"
+                    src="/images/wg/xiaomi.webp"
+                    alt="xiaomi"
                     borderRadius="control"
-                    p={3}
-                    bg="bg.subtle"
-                  >
-                    <Image
-                      w="100%"
-                      maxW="600px"
-                      mt={2}
-                      src="/images/wg/xiaomi.webp"
-                      alt="xiaomi"
-                      borderRadius="control"
-                    />
-                  </Box>
+                  />
                 </Collapse>
               </Tip>
 
