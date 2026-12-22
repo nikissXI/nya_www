@@ -133,7 +133,9 @@ export default function Page() {
         </DocStep>
 
         <DocStep step={2} role="客机">
-          <Text>其他玩家作为客机，点击主界面的合作，填写主机的喵服ip完成加入</Text>
+          <Text>
+            其他玩家作为客机，点击主界面的合作，填写主机的喵服ip完成加入
+          </Text>
           <DocMuted mt={1}>
             如果突然无法移动（这是游戏BUG），队友赠送任意物品通常可以解除；也可以在设置中改用摇杆加按钮操作
           </DocMuted>
@@ -148,7 +150,12 @@ export default function Page() {
 
       <DocTips>
         <DocTip>
-          如果是Windows做主机，试试关闭系统防火墙
+          如果是Windows做主机，试试关闭系统防火墙。并且主持多人农场后，检查设置是否如下图一样。
+          <DocImage
+            w="300px"
+            src="/images/stardewValley/windows_config.webp"
+            alt="windows_config"
+          />
         </DocTip>
         <DocTip>
           如果是iOS设备，在系统设置中找到星露谷，确认“本地网络”权限已开启
