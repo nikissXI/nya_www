@@ -82,8 +82,8 @@ export default function Page() {
             <br />
             如果打不开github也可以在这里下载，但不一定是最新版
             <br />
-            当前版本v0.17.0（2026.12.26更新）
-            <ExtLink href="/download/Isaac-LAN-v0.17.0-windows-x86.zip">
+            当前版本v0.18.0（2026.12.30更新）
+            <ExtLink href="/download/Isaac-LAN-v0.18.0-windows-x86.zip">
               点击下载联机mod
             </ExtLink>
           </Text>
